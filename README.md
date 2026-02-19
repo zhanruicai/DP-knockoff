@@ -9,7 +9,7 @@ Code to reproduce the empirical results in the paper **“Knockoffs Inference un
 ## Overview
 
 The **model-X knockoff** framework provides finite-sample FDR control for variable selection, but standard knockoff pipelines can leak information about individual records. This repository contains an implementation of the **differentially private knockoff (DP-knockoff)** workflow studied in the paper, together with scripts to generate the figures and supplementary experiments. 
----
+
 
 ## Repository structure
 
