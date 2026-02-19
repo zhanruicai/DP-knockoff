@@ -1,15 +1,14 @@
 # DP-knockoff
 
-Code to reproduce the empirical results in the paper **“Knockoffs Inference under Privacy Constraints”** (arXiv:2506.09690). :contentReference[oaicite:0]{index=0}
+Code to reproduce the empirical results in the paper **“Knockoffs Inference under Privacy Constraints”** (arXiv:2506.09690). 
 
-> **Paper:** Zhanrui Cai, Yingying Fan, Lan Gao. *Knockoffs Inference under Privacy Constraints*. arXiv:2506.09690 (2025). :contentReference[oaicite:1]{index=1}
+> **Paper:** Zhanrui Cai, Yingying Fan, Lan Gao. *Knockoffs Inference under Privacy Constraints*. arXiv:2506.09690 (2025). 
 
 ---
 
 ## Overview
 
-The **model-X knockoff** framework provides finite-sample FDR control for variable selection, but standard knockoff pipelines can leak information about individual records. This repository contains an implementation of the **differentially private knockoff (DP-knockoff)** workflow studied in the paper, together with scripts to generate the figures and supplementary experiments. :contentReference[oaicite:2]{index=2}
-
+The **model-X knockoff** framework provides finite-sample FDR control for variable selection, but standard knockoff pipelines can leak information about individual records. This repository contains an implementation of the **differentially private knockoff (DP-knockoff)** workflow studied in the paper, together with scripts to generate the figures and supplementary experiments. 
 ---
 
 ## Repository structure
