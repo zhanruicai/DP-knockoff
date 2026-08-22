@@ -1,14 +1,16 @@
 # DP-knockoff
 
-Code to reproduce the empirical results in the paper **"Knockoffs Inference under Privacy Constraints"** (arXiv:2506.09690).
+Code to reproduce the empirical results in the paper **"Knockoff Inference under Privacy Constraints"**, published in the *Journal of the Royal Statistical Society Series B: Statistical Methodology*.
 
-> **Paper:** Zhanrui Cai, Yingying Fan, Lan Gao. *Knockoffs Inference under Privacy Constraints*. arXiv:2506.09690 (2025).
+> **Paper:** Zhanrui Cai, Yingying Fan, and Lan Gao. *Knockoff inference under privacy constraints*. **Journal of the Royal Statistical Society Series B: Statistical Methodology**, qkag120 (2026). DOI: `10.1093/jrsssb/qkag120`.
+>
+> **Preprint:** arXiv:2506.09690.
 
 ---
 
 ## Overview
 
-The **model-X knockoff** framework provides finite-sample FDR control for variable selection, but standard knockoff pipelines can leak information about individual records. This repository contains implementations of the **differentially private knockoff (DP-knockoff)** workflows studied in the paper, together with scripts to reproduce the main simulation figures.
+The **model-X knockoff** framework provides finite-sample FDR control for variable selection, but standard knockoff pipelines can leak information about individual records. This repository contains implementations of the **differentially private knockoff (DP-knockoff)** workflows developed in the paper, together with scripts to reproduce the main simulation figures.
 
 The code is organized by algorithm and figure target. Each folder is intended to be self-contained: it includes the simulation driver, DP-knockoff helper functions, SLURM submission scripts, saved results, and a `result_analyze.R` script for generating summary plots.
 
